@@ -30,3 +30,26 @@ div.card {
 .quizzCard {
     width: 400px;
 }
+
+.quizz-answer-card:hover {
+ cursor: pointer;
+ background-color: rgba(0,0,0,0.2);
+}
+
+.bg-danger, .bg-success {
+    color: white;
+}
+
+.width-100 {
+    width: 100%;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.button-row {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+}
